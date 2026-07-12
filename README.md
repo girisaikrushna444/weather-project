@@ -1,2 +1,2 @@
 # Weather Project
-This is a weather project by using HTML, CSS and js.
+This is a Weather Project by using HTML, CSS and JS.
